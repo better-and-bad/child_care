@@ -1,0 +1,6 @@
+.Rproj.user
+.Rhistory
+.RData
+.Renviron
+data/NDCP2022.xlsx
+output/
